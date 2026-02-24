@@ -72,7 +72,7 @@ python final_csv_cleaner.py
 
 ## Technical Details
 
-**Language:** Python 3.x
+**Language:** Python 3.14.3
 **Libraries:** csv (built-in)
 **Lines of Code:** ~200
 
